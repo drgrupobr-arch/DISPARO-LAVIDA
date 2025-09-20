@@ -41,8 +41,9 @@ async def periodic_task():
     while True:
         await send_message_to_my_groups()
         print("Esperando 1 hora até o próximo envio...")
-        await asyncio.sleep(3600)  # Aguardar 1 hora (3600 segundos)
+        await asyncio.sleep(60)  # Aguardar 1 hora (3600 segundos)
 
 if __name__ == "__main__":
     with client:
         client.loop.run_until_complete(periodic_task())  # Inicia o loop
+
